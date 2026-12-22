@@ -27,3 +27,7 @@ python read-file.py
 4. Run `pip install pyinstaller`
 5. Run `pyinstaller --onefile read-file.py` to pack exe.
 6. Find `.exe` file at `dist/`
+
+## License
+
+This project is licensed under MITNC-1.0 (MIT + NO CLAUDE). See [LICENSE](LICENSE).
